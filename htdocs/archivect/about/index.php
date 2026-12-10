@@ -15,7 +15,7 @@ include($pos.'./php/header.php');
         <h3>Hello!</h3>
         <p>My name is Eireni (pronounced Ee-ree-nee). I don't have a formal email for this project yet, so until I do, to contact me just search my name (correctly spelt!) on your social media of choice and send me a request.</p>
         <p>When I was doing my BArch I made an Access database of the firms I could find because a word document wasn't cutting it. I've not had any luck on the P1 job hunt yet so this has been a way to keep my word that I would eventually share it and to try to keep myself sane.</p>
-        <p><a href="">I'm still working on this.</a>
+        <p><a href='https://github.com/Eireninerie/archivect'>I'm still working on this.</a>
     </div>
     <div class='boxed' id="goals">
         <h3>Current Goals</h3> (in no particular order)

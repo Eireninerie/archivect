@@ -43,7 +43,7 @@ echo '
 		
 		<ul>
 			<a href="'.$pos.'./soapboxes"><li>Client: Students<p>Please go to sleep and join a union. Im beggin</p></li></a>
-			<a href="kofee"><li>Author: Eireni M<p>If you liked this, maybe get me a coffee?</p></li></a>
+			<a href="https://ko-fi.com/archivect"><li>Author: Eireni M<p>If you liked this, maybe buy me a cuppa?</p></li></a>
 		</ul>
 		<a href="'.$pos.'./about"><ul>
 			<li>nts @ screen size</li>

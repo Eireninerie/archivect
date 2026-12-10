@@ -53,7 +53,7 @@ include($pos.'./php/header.php');
         <p>This is fully intended to be a tool for students. At any stage. </p>
         <p>I'm not looking to make any money from this, so I will only use this to share whatever I want. But hosting and domains do cost money so I wouldn't mind help if you this think project is worth anything.</p>
         <p>I'm not using any AI because that kills the fun of it for me. It's a controversial topic, I may give my 2 cents on it in the soapbox page; but for now, unless I state otherwise, no ai has been used. Would love to bring others on board if they would like to join in.</p>
-        <p>Regardless, I'm keeping this open source on Github. Please feel free to look at my code for a free horror story and tell me about my errors. This specific page is intended for firms in the UK but if someone wants to set one up for another country that would be fun.</p>
+        <p>Regardless, I'm keeping this open source on <a href='https://github.com/Eireninerie/archivect'>Github</a>. Please feel free to look at my code for a free horror story and tell me about my errors. This specific page is intended for firms in the UK but if someone wants to set one up for another country that would be fun.</p>
         <p>I miss old internet. I know the styling here is a touch old-fashioned.</p>
     </div>
 </div>

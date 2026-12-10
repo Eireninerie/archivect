@@ -502,11 +502,14 @@ input[type=radio]+.infobox, legend>.infobox{
     scrollbar-gutter: stable;
 }
 #Companies{
-    margin:110px 0 0 0;
+    margin:0 0 0 0;
+    text-align:left;
+    width:max-content;
 }
 .table{
     display:inline-block; 
     margin:0 15px;
+
     
 }
 

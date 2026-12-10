@@ -19,6 +19,7 @@ $pageSQL = "SELECT * FROM ".$primaryTable;
 	$pagequery = $conn->query($pageSQL);
 	$pages = ceil($pagequery->num_rows / $precs);
 ?>
+<div>
 <ul class="pagination">
     <li><a href="?page=1">First</a></li>
     <li class="<?php if($page <= 1){ echo 'disabled'; } ?>">
@@ -36,7 +37,4 @@ $limits = "LIMIT $offset,$precs";
 Companydeets('',$limits);
 ?>
 </div>
-<div style="height:50px">
-<?php
-include('../php/footer.php');
-?>
+</div>
